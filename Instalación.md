@@ -1,4 +1,7 @@
 # Installing Avengers
+## Pre requisitos
+
+
 ## Via Laravel Installer
 `composer global require laravel/installer`
 
