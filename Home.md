@@ -16,4 +16,4 @@
 ![Villanos](https://e.rpp-noticias.io/normal/2020/04/21/095709_930786.jpg)
 
 ### Pre-requisitos para instalar
-[PRE-REQUISITOS](Pre Requisitos)
+[Pre requisitos](Pre Requisitos)
